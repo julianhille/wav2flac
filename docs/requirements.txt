@@ -12,7 +12,7 @@ mkdocs==1.6.1
 mkdocs-get-deps==0.2.2
 packaging==26.4
 pathspec==1.1.1
-platformdirs==4.14.9
+platformdirs==4.14.10
 python-dateutil==4.0.0
 PyYAML==6.0.4
 pyyaml_env_tag==1.1
